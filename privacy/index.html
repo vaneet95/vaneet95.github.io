@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Vaneet</title>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #8ed165;
+      --background: #efe5d8;
+      --white: #fff;
+      --shadow: 0 4px 32px 0 rgba(34, 34, 34, 0.10);
+      --radius: 20px;
+      --transition: 0.25s cubic-bezier(.4,0,.2,1);
+    }
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(120deg, #efe5d8 0%, #e3f9e5 100%);
+      font-family: 'Epilogue', Arial, sans-serif;
+      color: #222;
+      min-height: 100vh;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    header {
+      width: 100%;
+      padding: 2.5rem 0 1.5rem 0;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.2rem;
+    }
+    .logo-svg {
+      width: 220px;
+      max-width: 90vw;
+      display: block;
+      margin: 0 auto;
+      transition: transform var(--transition);
+    }
+    .logo-svg:hover {
+      transform: scale(1.04) rotate(-2deg);
+    }
+    .page-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: var(--primary);
+      margin: 0.7rem 0 0.2rem 0;
+      text-align: center;
+      line-height: 1.1;
+      font-family: 'Epilogue', Arial, sans-serif;
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0 1rem 2rem 1rem;
+    }
+    .legal-container {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      max-width: 800px;
+      width: 100%;
+      margin: 2.5rem auto 0 auto;
+      padding: 2.5rem 2rem;
+      color: #222;
+      font-size: 1.08rem;
+      line-height: 1.7;
+    }
+    .legal-container h2 {
+      color: var(--primary);
+      font-size: 1.3rem;
+      margin-top: 2rem;
+      margin-bottom: 0.7rem;
+      font-weight: 700;
+    }
+    .legal-container h3 {
+      color: #4b7c2f;
+      font-size: 1.08rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+      font-weight: 700;
+    }
+    .legal-container a {
+      color: var(--primary);
+      text-decoration: underline;
+      word-break: break-all;
+    }
+    footer {
+      width: 100%;
+      background: transparent;
+      color: #888;
+      text-align: center;
+      font-size: 1rem;
+      padding: 2rem 0 1.5rem 0;
+      margin-top: auto;
+      letter-spacing: 0.2px;
+    }
+    @media (max-width: 700px) {
+      .page-title { font-size: 1.4rem; }
+      .legal-container { padding: 1.2rem 0.7rem; }
+    }
+    @media (max-width: 480px) {
+      .logo-svg { width: 140px; }
+      .page-title { font-size: 1.1rem; }
+      .legal-container { font-size: 0.98rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <svg class="logo-svg" width="220" height="51" viewBox="0 0 603 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M6 70C6 105.346 34.6538 134 70 134C105.346 134 134 105.346 134 70C134 34.6538 105.346 6 70 6C34.6538 6 6 34.6538 6 70Z" stroke="#8ED165" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M59.3333 59.3333L98.4444 41.5556L80.6667 80.6667L41.5556 98.4444L59.3333 59.3333Z" stroke="#8ED165" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M230.128 39.032L207.344 107H193.072L169.776 39.032H181.04L201.072 101.24H199.344L218.864 39.032H230.128ZM263.661 108.28C258.498 108.28 253.976 107.469 250.093 105.848C246.253 104.227 243.266 101.901 241.133 98.872C239 95.8 237.933 92.1307 237.933 87.864C237.933 83.4267 239.085 79.736 241.389 76.792C243.693 73.8053 246.936 71.48 251.117 69.816C255.298 68.152 260.162 67.0427 265.709 66.488C274.072 65.6347 280.024 64.8027 283.565 63.992C287.106 63.1387 288.877 61.7733 288.877 59.896C288.877 59.8533 288.877 59.832 288.877 59.832C288.877 59.7893 288.877 59.7467 288.877 59.704C288.877 55.7787 287.277 52.856 284.077 50.936C280.877 48.9733 276.248 47.992 270.189 47.992C263.874 47.992 258.968 49.1013 255.469 51.32C251.97 53.496 250.221 57.0373 250.221 61.944H239.469C239.469 56.8667 240.77 52.5573 243.373 49.016C245.976 45.432 249.581 42.7013 254.189 40.824C258.84 38.9467 264.194 38.008 270.253 38.008C275.8 38.008 280.792 38.8613 285.229 40.568C289.709 42.232 293.25 44.728 295.853 48.056C298.498 51.3413 299.821 55.416 299.821 60.28C299.821 61.176 299.821 62.072 299.821 62.968C299.821 63.8213 299.821 64.696 299.821 65.592V94.2C299.821 95.6933 299.885 97.144 300.013 98.552C300.141 99.96 300.354 101.197 300.653 102.264C301.037 103.544 301.464 104.589 301.933 105.4C302.402 106.168 302.786 106.701 303.085 107H292.141C291.928 106.787 291.608 106.296 291.181 105.528C290.754 104.717 290.349 103.779 289.965 102.712C289.666 101.859 289.432 100.792 289.261 99.512C289.09 98.1893 289.005 96.824 289.005 95.416L290.797 96.632C289.474 98.936 287.533 100.963 284.973 102.712C282.456 104.461 279.405 105.827 275.821 106.808C272.237 107.789 268.184 108.28 263.661 108.28ZM265.389 98.488C269.784 98.488 273.752 97.8267 277.293 96.504C280.834 95.1387 283.65 93.1333 285.741 90.488C287.832 87.8427 288.877 84.5573 288.877 80.632V67.128L291.309 71.224C288.578 72.2907 285.165 73.1653 281.069 73.848C277.016 74.488 272.77 75.0213 268.333 75.448C261.89 76.0453 257.026 77.176 253.741 78.84C250.498 80.504 248.877 83.2987 248.877 87.224C248.877 90.936 250.221 93.752 252.909 95.672C255.597 97.5493 259.757 98.488 265.389 98.488ZM366.557 107V74.424C366.557 72.4613 366.557 70.8613 366.557 69.624C366.557 68.344 366.557 67.128 366.557 65.976C366.557 62.4347 365.96 59.3413 364.765 56.696C363.57 54.0507 361.693 52.0027 359.133 50.552C356.573 49.1013 353.224 48.376 349.085 48.376C345.458 48.376 342.088 49.3147 338.973 51.192C335.901 53.0267 333.426 55.5227 331.549 58.68C329.714 61.7947 328.797 65.2933 328.797 69.176L322.589 66.808C322.589 61.4747 323.89 56.632 326.493 52.28C329.138 47.928 332.637 44.472 336.989 41.912C341.384 39.3093 346.162 38.008 351.325 38.008C356.573 38.008 361.16 39.0107 365.085 41.016C369.01 43.0213 372.04 45.9013 374.173 49.656C376.349 53.368 377.437 57.848 377.437 63.096C377.437 64.9733 377.437 67.0213 377.437 69.24C377.437 71.4587 377.437 73.528 377.437 75.448V107H366.557ZM317.917 107V39.032H328.797V107H317.917ZM399.937 77.368V67.64H452.481L450.561 70.84C450.561 70.584 450.561 70.3493 450.561 70.136C450.561 69.88 450.561 69.6453 450.561 69.432C450.561 65.5067 449.729 61.9227 448.065 58.68C446.444 55.3947 444.012 52.7707 440.769 50.808C437.526 48.8453 433.516 47.864 428.737 47.864C423.916 47.864 419.67 48.888 416.001 50.936C412.332 52.984 409.473 55.8853 407.425 59.64C405.377 63.352 404.353 67.7893 404.353 72.952C404.353 78.2 405.334 82.7227 407.297 86.52C409.302 90.3173 412.14 93.24 415.809 95.288C419.478 97.336 423.83 98.36 428.865 98.36C432.449 98.36 435.564 97.9973 438.209 97.272C440.854 96.504 443.03 95.5013 444.737 94.264C446.486 92.984 447.809 91.5973 448.705 90.104C449.601 88.6107 450.134 87.1173 450.305 85.624H461.185C460.972 88.3547 460.118 91.064 458.625 93.752C457.132 96.44 455.02 98.8933 452.289 101.112C449.558 103.288 446.209 105.037 442.241 106.36C438.273 107.683 433.708 108.344 428.545 108.344C421.718 108.344 415.702 106.851 410.497 103.864C405.292 100.877 401.196 96.7387 398.209 91.448C395.265 86.1573 393.793 80.0773 393.793 73.208C393.793 66.2533 395.286 60.152 398.273 54.904C401.26 49.6133 405.377 45.4747 410.625 42.488C415.873 39.5013 421.868 38.008 428.609 38.008C435.478 38.008 441.43 39.5013 446.465 42.488C451.5 45.4747 455.382 49.5707 458.113 54.776C460.844 59.9387 462.209 65.8267 462.209 72.44C462.209 73.1227 462.188 74.0187 462.145 75.128C462.102 76.2373 462.038 76.984 461.953 77.368H399.937ZM482.687 77.368V67.64H535.231L533.311 70.84C533.311 70.584 533.311 70.3493 533.311 70.136C533.311 69.88 533.311 69.6453 533.311 69.432C533.311 65.5067 532.479 61.9227 530.815 58.68C529.194 55.3947 526.762 52.7707 523.519 50.808C520.276 48.8453 516.266 47.864 511.487 47.864C506.666 47.864 502.42 48.888 498.751 50.936C495.082 52.984 492.223 55.8853 490.175 59.64C488.127 63.352 487.103 67.7893 487.103 72.952C487.103 78.2 488.084 82.7227 490.047 86.52C492.052 90.3173 494.89 93.24 498.559 95.288C502.228 97.336 506.58 98.36 511.615 98.36C515.199 98.36 518.314 97.9973 520.959 97.272C523.604 96.504 525.78 95.5013 527.487 94.264C529.236 92.984 530.559 91.5973 531.455 90.104C532.351 88.6107 532.884 87.1173 533.055 85.624H543.935C543.722 88.3547 542.868 91.064 541.375 93.752C539.882 96.44 537.77 98.8933 535.039 101.112C532.308 103.288 528.959 105.037 524.991 106.36C521.023 107.683 516.458 108.344 511.295 108.344C504.468 108.344 498.452 106.851 493.247 103.864C488.042 100.877 483.946 96.7387 480.959 91.448C478.015 86.1573 476.543 80.0773 476.543 73.208C476.543 66.2533 478.036 60.152 481.023 54.904C484.01 49.6133 488.127 45.4747 493.375 42.488C498.623 39.5013 504.618 38.008 511.359 38.008C518.228 38.008 524.18 39.5013 529.215 42.488C534.25 45.4747 538.132 49.5707 540.863 54.776C543.594 59.9387 544.959 65.8267 544.959 72.44C544.959 73.1227 544.938 74.0187 544.895 75.128C544.852 76.2373 544.788 76.984 544.703 77.368H482.687ZM587.422 108.024C585.331 108.024 583.283 107.789 581.278 107.32C579.273 106.851 577.459 106.019 575.838 104.824C574.259 103.587 573.001 101.859 572.062 99.64C571.123 97.3787 570.654 94.4773 570.654 90.936C570.654 90.04 570.654 89.1227 570.654 88.184C570.654 87.2027 570.654 86.1787 570.654 85.112V48.632H554.078V39.032H564.702C566.153 39.032 567.283 38.9893 568.094 38.904C568.905 38.776 569.481 38.4987 569.822 38.072C570.206 37.6027 570.441 36.8987 570.526 35.96C570.611 34.9787 570.654 33.6347 570.654 31.928V16.504H581.598V39.032H602.846V48.632H581.598V81.592C581.598 82.5307 581.598 83.448 581.598 84.344C581.598 85.24 581.598 86.072 581.598 86.84C581.598 90.4667 582.025 93.304 582.878 95.352C583.774 97.4 585.758 98.424 588.83 98.424C590.067 98.424 591.241 98.3173 592.35 98.104C593.459 97.8907 594.291 97.6773 594.846 97.464V106.936C594.121 107.192 593.097 107.427 591.774 107.64C590.494 107.896 589.043 108.024 587.422 108.024Z" fill="#8ED165"/>
+      </svg>
+    </div>
+
+    <div class="legal-container">
+      <h2>Politique de confidentialité</h2>
+      <p>
+        Cette politique de confidentialité régit la collecte, l’utilisation et le partage des informations personnelles par <strong>Vaneet</strong>, un bot Discord développé par <strong>refresh4ever</strong>. En utilisant Vaneet, vous acceptez les termes de cette politique de confidentialité.
+      </p>
+
+      <h2>Informations collectées</h2>
+      <p>
+        Nous collectons les informations que vous fournissez lors de l’utilisation du bot, notamment :
+        <ul>
+          <li>Votre identifiant Discord (user ID) et votre nom d’utilisateur</li>
+          <li>Les informations sur les serveurs et salons où le bot est utilisé</li>
+          <li>Le contenu des messages uniquement si cela est nécessaire au fonctionnement de certaines commandes ou fonctionnalités</li>
+          <li>Des données d’utilisation telles que la fréquence et la durée d’utilisation du bot</li>
+        </ul>
+        Nous ne collectons aucune donnée sensible sans votre consentement explicite.
+      </p>
+
+      <h2>Utilisation des informations</h2>
+      <p>
+        Vos informations sont utilisées pour :
+        <ul>
+          <li>Assurer le fonctionnement, la sécurité et l’amélioration de Vaneet</li>
+          <li>Fournir une assistance et répondre à vos demandes</li>
+          <li>Développer de nouvelles fonctionnalités ou services</li>
+          <li>Effectuer des analyses statistiques et techniques</li>
+          <li>Respecter nos obligations légales</li>
+        </ul>
+        Les données ne sont jamais utilisées à des fins commerciales ou publicitaires.
+      </p>
+
+      <h2>Partage des informations</h2>
+      <p>
+        Nous ne vendons ni ne partageons vos informations personnelles avec des tiers. Toutefois, nous pouvons être amenés à divulguer certaines informations en réponse à une procédure judiciaire, à une demande d’une autorité administrative ou pour respecter la législation en vigueur.
+      </p>
+
+      <h2>Durée de conservation</h2>
+      <p>
+        Vos informations sont conservées uniquement le temps nécessaire pour fournir les services de Vaneet ou pour respecter nos obligations légales. Vous pouvez demander la suppression de vos données à tout moment en nous contactant.
+      </p>
+
+      <h2>Sécurité des données</h2>
+      <p>
+        Nous mettons en œuvre des mesures de sécurité raisonnables pour protéger vos informations contre tout accès, modification ou destruction non autorisés. Cependant, aucun système n’est totalement infaillible et nous ne pouvons garantir une sécurité absolue.
+      </p>
+
+      <h2>Vos droits</h2>
+      <p>
+        Conformément au RGPD et à la législation française, vous disposez d’un droit d’accès, de rectification, de suppression et de portabilité de vos données. Pour exercer ces droits, contactez-nous à l’adresse ci-dessous.
+      </p>
+
+      <h2>Modifications de la politique de confidentialité</h2>
+      <p>
+        Nous pouvons mettre à jour cette politique de confidentialité à tout moment. Toute modification sera publiée sur cette page. L’utilisation continue de Vaneet après modification vaut acceptation de la nouvelle politique.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Pour toute question ou demande concernant cette politique de confidentialité, contactez-nous à : <a href="mailto:hello.vaneet@gmail.com">hello.vaneet@gmail.com</a>
+      </p>
+
+      <h2>Date d’entrée en vigueur</h2>
+      <p>
+        Cette politique de confidentialité est effective à compter du 14 août 2025.
+      </p>
+    </div>
+  </main>
+  <footer>
+    &copy; 2025 Vaneet.
+  </footer>
+</body>
+</html>
